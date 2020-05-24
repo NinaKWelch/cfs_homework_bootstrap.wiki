@@ -42,7 +42,7 @@ For Windows:
 
 ## Authenticating
 
-You need to connect your GitHub account to GitHub Desktop in order to upload your project to GitHub.
+You need to connect your GitHub account to GitHub Desktop in order to upload your project.
 
 1. Sign in to your GitHub account via [GitHub website](https://github.com/)
 
