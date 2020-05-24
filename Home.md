@@ -139,5 +139,9 @@ Take note of the **Local Path**. This is where the project will be copied on you
 After the repository has been cloned your GitHub Desktop should look something like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590355641/github_6_x7ae2y.png)
+***
 
+Now you should have a copy of the project on your computer at the location where it was cloned (local path).
+
+8. Open the cloned project's root folder in VS Code.
 
