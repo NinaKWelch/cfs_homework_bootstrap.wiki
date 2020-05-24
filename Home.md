@@ -82,4 +82,7 @@ For both:
 
 5. Make sure VS Code is selected as your **external editor** 
 
-# Cloning a repository
+# Using GitHub
+
+
+
