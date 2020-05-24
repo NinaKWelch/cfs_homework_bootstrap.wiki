@@ -116,8 +116,13 @@ You can clone the repository form your GitHub account to your computer via GitHu
 
 5. Click on the **Clone or Download** button
 
-6. Select **Open in Desktop**
-
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590353274/github_4png_vqcnlq.png)
 
+6. Select **Open in Desktop**
 
+- If you get a prompt for opening GitHub Desktop, select **Open**
+- If you get a prompt for accessing files, select **OK**
+
+This will open your GutHub Desktop application and you should see a modal window like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590353641/github_5_qe71lx.png)
