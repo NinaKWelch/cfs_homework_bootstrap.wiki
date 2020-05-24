@@ -145,9 +145,7 @@ Now you should have a copy of the _homework_bootstrap_ project on your computer 
 
 # Exporting CodePen Project
 
-You project will be published on GitHub pages. In order to do so you need a create GitHub account and download GitHub Desktop. You can find a step by step guide [here](https://github.com/NinaKWelch/homework_bootstrap/wiki).
-
-If you have created your project files with CodePen Project instead of VS Code, you need to export your project to your computer.
+You project will be published on GitHub pages. If you have created your project files with CodePen Project instead of VS Code, you need to export your project to your computer.
 
 1. Go to the project page at CodePen
 
