@@ -120,7 +120,7 @@ You can clone the repository form your GitHub account to your computer via GitHu
 5. Click on the **Clone or Download** button
 
 ***
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590353274/github_4png_vqcnlq.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590355369/github_4_t34phm.png)
 ***
 
 6. Select **Open in Desktop**
@@ -132,8 +132,10 @@ This will open your GitHub Desktop application and you should see a modal window
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590353641/github_5_qe71lx.png)
 
-Take note of the **local path**. This is where the project will be copied on your computer. 
+Take note of the **Local Path**. This is where the project will be copied on your computer. 
 
 7. Select **Clone**
+
+After the repository has been cloned you will see a screen like this:
 
 
