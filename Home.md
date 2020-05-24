@@ -157,4 +157,4 @@ You project will be published on GitHub pages. If you have created your project 
 
 4. Open the downloaded zip folder when it has been downloaded
 
-5. Rename the opened zip folder something you can recognise like _my_project_ and place it on your desktop
+5. Rename the folder something you can recognise like _my_project_ and place it on your desktop
