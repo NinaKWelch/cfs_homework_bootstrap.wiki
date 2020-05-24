@@ -58,7 +58,7 @@ If you have any issues, check the [help](https://help.github.com/en/desktop/gett
 
 ## Configuration
 
-Let's make sure that VS Code is selected as our default code editor 
+Let's make sure that VS Code is selected as the default code editor.
 
 1. Open your **GitHub Desktop** application
 
