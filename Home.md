@@ -118,4 +118,6 @@ You can clone the repository form your GitHub account to your computer via GitHu
 
 6. Select **Open in Desktop**
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590353108/github_4_k9cgqv.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590353274/github_4png_vqcnlq.png)
+
+
