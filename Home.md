@@ -100,7 +100,7 @@ You can fork an existing repository from GitHub. Let's fork a starter template f
 
 3. Select **Fork** on the top right
 
-![]()
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590356662/github_3_kkaodv.png)
 
 This will fork the _homework_bootstrap_ repository to your GitHub account.
 
