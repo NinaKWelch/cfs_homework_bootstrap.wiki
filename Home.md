@@ -30,13 +30,16 @@ Your landing page should look something like this:
 
 For MacOS:
 
-4. After the file has been unzipped, double-click on **GitHub Desktop**
+4. After the file has been unzipped, place your **GitHub Desktop** application inside your Applications folder 
+
+5. Double-click on **GitHub Desktop** application icon to open
 
 For Windows:
 
 4. Click **Install** in the pop-up window
 
 5. After the program has been installed, click **Run**
+
 
 ## Authenticating
 
@@ -86,7 +89,7 @@ For both:
 
 # Repository
 
-A GitHub [repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories) is like a folder for your project. Your project's repository contains all of your project's files and stores each file's revision history. You can also discuss and manage your project's work within the repository.
+A GitHub [repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories) is like a folder for your project. Your project's repository contains all of your project's files and stores each file's revision history. 
 
 ## Forking a repository
 
