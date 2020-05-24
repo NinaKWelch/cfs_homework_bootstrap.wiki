@@ -82,7 +82,39 @@ For both:
 
 5. Make sure VS Code is selected as your **external editor** 
 
-# Using GitHub
+***
 
+# Repository
 
+A GitHub [repository](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories) is like a folder for your project. Your project's repository contains all of your project's files and stores each file's revision history. You can also discuss and manage your project's work within the repository.
 
+## Forking a repository
+
+You can fork an existing repository someone else has created. Let's fork a starter template for Bootstrap project: 
+
+1. Sign in to your GitHub account (unless you are already signed in)
+
+2. Go to https://github.com/NinaKWelch/homework_bootstrap
+
+3. Select **Fork** on the top right
+
+![]()
+
+This will fork the repository to your GitHub account.
+
+## Cloning a repository
+
+You can clone the repository form your GitHub account to your computer via GitHub Desktop. This way you can start making changes to it in your code editor (VS Code).
+
+1. Go to your GitHub account 
+
+2. Click on the avatar button (top right)
+
+3. Select **Your repositories** from the dropdown menu 
+
+4. Click on **homework_bootstrap** repository you have just forked
+
+5. Click on the **Clone or Download** button
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590352900/github_3_rczoqo.png)
+Select Open in Desktop
