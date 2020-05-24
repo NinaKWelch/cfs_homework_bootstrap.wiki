@@ -136,6 +136,8 @@ Take note of the **Local Path**. This is where the project will be copied on you
 
 7. Select **Clone**
 
-After the repository has been cloned you will see a screen like this:
+After the repository has been cloned your GitHub Desktop should look something like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590355641/github_6_x7ae2y.png)
 
 
