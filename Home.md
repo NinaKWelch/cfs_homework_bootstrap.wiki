@@ -118,7 +118,6 @@ You can clone the repository form your GitHub account to your computer via GitHu
 
 5. Click on the **Clone or Download** button
 
-***
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590355369/github_4_t34phm.png)
 ***
 
