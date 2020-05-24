@@ -93,9 +93,9 @@ A GitHub [repository](https://help.github.com/en/github/creating-cloning-and-arc
 
 ## Forking a repository
 
-You can fork an existing repository someone else has created. Let's fork a starter template for Bootstrap project: 
+You can fork an existing repository from GitHub. Let's fork a starter template for Bootstrap project: 
 
-1. Sign in to your GitHub account (unless you are already signed in)
+1. Sign in to your GitHub account
 
 2. Go to https://github.com/NinaKWelch/homework_bootstrap
 
@@ -103,7 +103,7 @@ You can fork an existing repository someone else has created. Let's fork a start
 
 ![]()
 
-This will fork the repository to your GitHub account.
+This will fork the _homework_bootstrap_ repository to your GitHub account.
 
 ## Cloning a repository
 
@@ -115,11 +115,12 @@ You can clone the repository form your GitHub account to your computer via GitHu
 
 3. Select **Your repositories** from the dropdown menu 
 
-4. Click on **homework_bootstrap** repository you have just forked
+4. Click on _homework_bootstrap_ repository you have just forked
 
 5. Click on the **Clone or Download** button
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1590353274/github_4png_vqcnlq.png)
+***
 
 6. Select **Open in Desktop**
 
