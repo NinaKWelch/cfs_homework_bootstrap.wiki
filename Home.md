@@ -64,17 +64,17 @@ Let's make sure that VS Code is selected as the default code editor.
 
 For MacOS:
 
-2. In the upper-left corner of your screen, select the **GitHub Desktop** menu
+2. Open the dropdown menu by clicking on **GitHub Desktop** in the upper-left corner of the window
 
-3. Click **Preferences**
+3. Select **Preferences**
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_250/v1590090305/github_2_vpvktf.png)
 
 For Windows:
 
-2. In the upper-left corner of the window, select the **File** menu
+2. Open the dropdown menu by clicking on **File** in the upper-left corner of the window
 
-3. Click **Options** 
+3. Select **Options** 
 
 ![](https://help.github.com/assets/images/help/desktop/windows-choose-options.png)
 
