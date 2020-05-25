@@ -29,7 +29,7 @@ Your landing page should look something like this:
 
 For MacOS:
 
-4. After the file has been unzipped, place your **GitHub Desktop** application inside your Applications folder 
+4. Place the unzipped **GitHub Desktop** application inside your Applications folder 
 
 5. Double-click on **GitHub Desktop** application icon to open
 
