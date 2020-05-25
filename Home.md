@@ -155,6 +155,6 @@ You project will be published on GitHub pages. If you have created your project 
 
 3. Click on **Download.zip**
 
-4. Open the downloaded zip folder when it has been downloaded
+4. Unzip the folder when it has been downloaded
 
 5. Rename the folder something you can recognise like _my_project_ and place it on your desktop
